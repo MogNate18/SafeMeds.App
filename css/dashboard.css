@@ -80,11 +80,11 @@
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
   grid-column: span 9;
   grid-row: 2;
-  height: 330px;
+  min-height: 330px;
   display: flex;
   flex-direction: column;
   gap: 20px;
-  padding: 24px;
+  padding: 5px 24px 24px 10px;
   box-sizing: border-box;
 }
 
@@ -179,7 +179,7 @@
   padding: 4px 10px;
   border-radius: 20px;
   font-size: 0.75rem;
-  font-weight: 700;
+  font-weight: bold;
 }
 .numbers {
   display: flex;
@@ -387,7 +387,7 @@
   margin-top: 4px;
 }
 
-/***************************************** Box 6 Styling ************************************************/
+/***************************************** Box 4 Styling ************************************************/
 .metric-med-chart {
   background-color: #ffffff;
   border-radius: 16px;
@@ -457,7 +457,128 @@
   padding-top: 4px;
 }
 
-/* ------------------------------------------------ Box 9 styling -------------------------------------------------- */
+/* ------------------------------------------------- Box 5 styling ------------------------------------------------- */
+.inventory-widget {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 12px 10px;
+}
+.header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: bold;
+}
+.text-management {
+  font-family: sans-serif;
+  align-self: normal;
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.2rem;
+}
+.controls-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.metric-filter {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 8px 12px;
+  width: 200px;
+  font-size: 14px;
+}
+.filter-button {
+  background-color: #005a70;
+  color: #ffffff;
+  border-radius: 12px;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+.table-header {
+  display: flex;
+  align-items: center;
+  padding: 12px 16px;
+  background-color: #f8fafc;
+  font-size: 13px;
+  font-weight: bold;
+  font-family: sans-serif;
+  color: black;
+  text-align: left;
+}
+.table-row {
+  display: flex;
+  align-items: center;
+  padding: 12px 16px;
+  font-size: 13px;
+  color: #334155;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: left;
+}
+.metric-checkbox {
+  width: 48px;
+}
+.col-name {
+  width: 20%;
+}
+.col-sku {
+  width: 10%;
+}
+.col-cat {
+  width: 12%;
+}
+.col-restocked {
+  width: 14%;
+}
+.col-stock {
+  width: 10%;
+}
+.col-reorder {
+  width: 10%;
+}
+.col-rating {
+  width: 10%;
+}
+.col-action {
+  width: 10%;
+}
+.badge {
+  width: 80px;
+  height: 24px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.badge-green {
+  background-color: #15803d;
+  color: #dcfce7;
+  border-radius: 12px;
+  padding: 8px 16px;
+  width: 10px;
+  cursor: pointer;
+}
+.badge-yellow {
+  background-color: #a16207;
+  color: #fef9c3;
+  border-radius: 12px;
+  padding: 8px 16px;
+  width: 10px;
+  cursor: pointer;
+}
+.badge-red {
+  background-color: #b91c1c;
+  color: #fee2e2;
+  border-radius: 12px;
+  padding: 8px 16px;
+  width: 10px;
+  cursor: pointer;
+}
+/* ------------------------------------------------ Box 6 styling -------------------------------------------------- */
 .notification {
   display: flex;
   justify-content: space-between;
@@ -563,7 +684,7 @@
   white-space: nowrap;
 }
 
-/* ------------------------------------------------ Box 10 styling -------------------------------------------------- */
+/* ------------------------------------------------ Box 7 styling -------------------------------------------------- */
 .review {
   display: flex;
   align-items: center;
@@ -632,17 +753,3 @@
   border-top: 1px solid #f1f5f9;
   margin: 0 14px;
 }
-/* 
-.workspace-lower-gradient-fill {
-  grid-column: 1 / span 12;
-  grid-row: 3;
-  width: 100%;
-  background: linear-gradient(90deg, #0b5599 0%, #0d9494 50%, #0db89a 100%);
-  min-height: 200px;
-  margin-left: -290px;
-  margin-right: -40px;
-  margin-bottom: -10px;
-  position: relative;
-  z-index: 1;
-}
-  */

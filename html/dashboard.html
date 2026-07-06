@@ -67,7 +67,7 @@
     <main class="dashboard-workspace">
       <div class="metric-total-meds">
         <div class="meds">
-          <span>Total Medicines</span>
+          <span>Total Meds</span>
           <span class="new">New</span>
         </div>
         <div class="numbers">
@@ -180,12 +180,123 @@
 
       <!------------------------------------ Widget 5 --------------------------------->
       <div class="metric-inventory">
-        <p>Inventory Management</p>
+        <div class="inventory-widget">
+          <div class="header-row">
+            <h2 class="text-management">Inventory Management</h2>
+            <div class="controls-group">
+              <input class="metric-filter" placeholder="filter" />
+              <button class="filter-button">Filter</button>
+            </div>
+          </div>
+          <div class="table-container">
+            <div class="table-header">
+              <input class="metric-checkbox" type="checkbox" />
+              <div class="col-name">Item Name</div>
+              <div class="col-sku">SKU</div>
+              <div class="col-cat">Category</div>
+              <div class="col-stock">Current Stock</div>
+              <div class="col-reorder">Reorder Point</div>
+              <div class="col-restocked">Last Restocked</div>
+              <div class="col-rating">Safety Rating</div>
+              <div class="col-action">Action</div>
+            </div>
+
+            <div class="table-row">
+              <!-- First Row Data -->
+              <input class="metric-checkbox" type="checkbox" />
+              <div class="col-name">
+                <span>Paracetamol</span>
+              </div>
+              <div class="col-sku">1000</div>
+              <div class="col-cat">Pain Relief</div>
+              <div class="col-stock">250</div>
+              <div class="col-reorder">30</div>
+              <div class="col-restocked">Jul 1, 2026</div>
+              <div class="col-rating">
+                <span class="badge badge-green">Green</span>
+              </div>
+              <div class="col-action">
+                <a href="#">Edit</a> / <a href="#">Order</a>
+              </div>
+            </div>
+            <div class="table-row">
+              <!-- Second Row Data -->
+              <input class="metric-checkbox" type="checkbox" />
+              <div class="col-name">
+                <span>Ibuprofen</span>
+              </div>
+              <div class="col-sku">2300</div>
+              <div class="col-cat">Antibiotics</div>
+              <div class="col-stock">100</div>
+              <div class="col-reorder">40</div>
+              <div class="col-restocked">Apr 16, 2026</div>
+              <div class="col-rating">
+                <span class="badge badge-yellow">Yellow</span>
+              </div>
+              <div class="col-action">
+                <a href="#">Edit</a> / <a href="#">Order</a>
+              </div>
+            </div>
+            <div class="table-row">
+              <!-- Third Row Data -->
+              <input class="metric-checkbox" type="checkbox" />
+              <div class="col-name">
+                <span>Cetrizine</span>
+              </div>
+              <div class="col-sku">3400</div>
+              <div class="col-cat">Vitamins</div>
+              <div class="col-stock">80</div>
+              <div class="col-reorder">20</div>
+              <div class="col-restocked">Feb 27, 2026</div>
+              <div class="col-rating">
+                <span class="badge badge-red">red</span>
+              </div>
+              <div class="col-action">
+                <a href="#">Edit</a> / <a href="#">Order</a>
+              </div>
+            </div>
+            <div class="table-row">
+              <!-- Forth Row Data -->
+              <input class="metric-checkbox" type="checkbox" />
+              <div class="col-name">
+                <span>Cetrizine</span>
+              </div>
+              <div class="col-sku">4500</div>
+              <div class="col-cat">Chronic</div>
+              <div class="col-stock">65</div>
+              <div class="col-reorder">55</div>
+              <div class="col-restocked">Jan 17, 2026</div>
+              <div class="col-rating">
+                <span class="badge badge-green">Green</span>
+              </div>
+              <div class="col-action">
+                <a href="#">Edit</a> / <a href="#">Order</a>
+              </div>
+            </div>
+            <div class="table-row">
+              <!-- Forth Row Data -->
+              <input class="metric-checkbox" type="checkbox" />
+              <div class="col-name">
+                <span>Maecetamo</span>
+              </div>
+              <div class="col-sku">6500</div>
+              <div class="col-cat">Chronic M...</div>
+              <div class="col-stock">95</div>
+              <div class="col-reorder">158</div>
+              <div class="col-restocked">May 04, 2026</div>
+              <div class="col-rating">
+                <span class="badge badge-green">Green</span>
+              </div>
+              <div class="col-action">
+                <a href="#">Edit</a> / <a href="#">Order</a>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
 
-      <!-- **************************** The last Widgets ************************************* -->
       <div class="dashboard-right-sidebar">
-        <!--------------------------------------- Widget 9 -------------------------------->
+        <!--------------------------------------- Widget 6 -------------------------------->
         <div class="metric-notifications">
           <div class="notification">
             <span class="notif-title">Notifications</span>
@@ -228,7 +339,7 @@
             </div>
           </div>
         </div>
-        <!------------------------------------ Widget 10 ----------------------------->
+        <!------------------------------------ Widget 7 ----------------------------->
         <div class="metric-reviews">
           <div class="review">
             <span class="rating">Customer Reviews and Ratings</span>
