@@ -52,13 +52,29 @@
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
   grid-column: span 2;
   height: 200px;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+  will-change: transform;
+}
+.metric-total-meds:hover {
+  transform: translate(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
 }
 .metric-low-stock {
   background-color: #fce7e6;
   border-radius: 16px;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
   grid-column: span 2;
   height: 200px;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+  will-change: transform;
+}
+.metric-low-stock:hover {
+  transform: translate(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
 }
 .metric-monthly-sales {
   background-color: #ffffff;
@@ -66,6 +82,14 @@
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
   grid-column: span 3;
   height: 200px;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+  will-change: transform;
+}
+.metric-monthly-sales:hover {
+  transform: translate(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
 }
 .metric-orders-received {
   background-color: #ffffff;
@@ -73,6 +97,14 @@
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
   grid-column: span 2;
   height: 200px;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+  will-change: transform;
+}
+.metric-orders-received:hover {
+  transform: translate(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
 }
 .metric-inventory {
   background-color: #ffffff;
@@ -86,6 +118,14 @@
   gap: 20px;
   padding: 5px 24px 24px 10px;
   box-sizing: border-box;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+  will-change: transform;
+}
+.metric-inventory:hover {
+  transform: translate(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
 }
 
 /* ---------- This 3 are grouped Together ----------------- */
@@ -105,6 +145,14 @@
   box-sizing: border-box;
   padding: 20px;
   gap: 24px;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+  will-change: transform;
+}
+.metric-notifications:hover {
+  transform: translate(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
 }
 .metric-reviews {
   height: auto;
@@ -114,6 +162,14 @@
   box-sizing: border-box;
   padding: 20px;
   gap: 24px;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+  will-change: transform;
+}
+.metric-reviews:hover {
+  transform: translate(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
 }
 
 /* $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ */
