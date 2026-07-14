@@ -140,17 +140,6 @@ body {
 
 
 
-
-
-
-
-
-
-
-
-
-
-
 /* Footer */
 .footer {
   background: linear-gradient(135deg, #0b5394, #14b8a6);
@@ -703,9 +692,7 @@ body {
         margin: 0;
       }
 
-      /* ==========================================================================
-         EARLY ADOPTERS STRIP (dark blue)
-      ========================================================================== */
+
       .early-inner {
         text-align: center;
       }
